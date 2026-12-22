@@ -1,32 +1,11 @@
-# cleanCity
-Civic engagement platform that empowers citizens to report cleanliness issues, track complaints, and contribute to building cleaner and smarter cities.
-CleanCity
+# CleanCity
 
-CleanCity is a civic engagement platform designed to encourage public participation in maintaining clean and sustainable urban environments. Citizens can report issues such as garbage accumulation, littering, and sanitation problems, helping local authorities respond more effectively.
+CleanCity is a civic reporting prototype built with Base44. A resident can report a sanitation issue and follow the status of the complaint.
 
-Features
-Report cleanliness and sanitation issues
-Track complaint status in real time
-Community-driven city improvement
-User-friendly and responsive interface
-Promote awareness for a cleaner environment
-Tech Stack
-Base44
-HTML
-CSS
-JavaScript
-Responsive Web Design
-Objective
+[Open CleanCity](https://clean-city-16443843.base44.app/) · Sign-in required
 
-To create a digital bridge between citizens and municipal authorities, enabling faster issue reporting, better accountability, and cleaner cities through community collaboration.
+## Example workflow
 
-Live Demo
+A resident spots a missed garbage collection. They submit a report, then return to the complaint to check whether its status has changed. Keeping each update with the original report gives residents one place to follow up.
 
-https://clean-city-16443843.base44.app
-
-Author
-
-Mayur Patil | B.Tech CSE (Data Science) Student 🚀
-
-GitHub Topics:
-civic-tech smart-city community-platform web-app javascript responsive-design cleanliness-management citizen-engagement base44 social-impact
+This repository contains the project overview. Base44 hosts the application and manages access. There is no local build in this repository.
